@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env.local
+.env
+.env.*
+!.env.local.example
+*.log
+.DS_Store
+Thumbs.db
+.vite/
